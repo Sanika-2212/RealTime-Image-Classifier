@@ -1,5 +1,5 @@
 
-# Marvellous Real-Time Image Classification
+# Real-Time Image Classification
 
 A real-time image classification application built using Python, TensorFlow, MobileNetV2, and OpenCV. The project uses a pretrained CNN model to identify objects captured through a live webcam feed.
 
@@ -34,8 +34,8 @@ A real-time image classification application built using Python, TensorFlow, Mob
 ## Project Structure
 
 ```text
-Marvellous-Realtime-Image-Classification/
-├── Marvellous_Realtime_Image_Classification.py
+Realtime-Image-Classification/
+├── Realtime_Image_Classification.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -46,8 +46,8 @@ Marvellous-Realtime-Image-Classification/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Marvellous-Realtime-Image-Classification.git
-cd Marvellous-Realtime-Image-Classification
+git clone https://github.com/YOUR-USERNAME/Realtime-Image-Classification.git
+cd Realtime-Image-Classification
 ```
 
 Replace `YOUR-USERNAME` with your GitHub username.
@@ -74,7 +74,7 @@ pip install -r requirements.txt
 ### 4. Run the Application
 
 ```bash
-python Marvellous_Realtime_Image_Classification.py
+python Realtime_Image_Classification.py
 ```
 
 Ensure your webcam is connected and accessible. Press **q** to exit the application.
