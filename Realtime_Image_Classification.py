@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 from tensorflow.keras.applications.mobilenet_v2 import MobileNetV2, preprocess_input, decode_predictions
 
-def MarvellousImageClassifier():
+def ImageClassifier():
     # 1) Load pre-trained CNN (ImageNet)
     model = MobileNetV2(weights="imagenet")
 
@@ -33,7 +33,7 @@ def MarvellousImageClassifier():
         # 5) Overlay prediction on the frame
         cv2.putText(frame, label, (16, 40), cv2.FONT_HERSHEY_SIMPLEX, 1.0, (0, 255, 0), 2, cv2.LINE_AA)
 
-        cv2.imshow("Marvellous Real-time CNN Classification", frame)
+        cv2.imshow("Real-time CNN Classification", frame)
 
         # 6) Exit
         if cv2.waitKey(1) & 0xFF == ord('q'):
@@ -44,7 +44,7 @@ def MarvellousImageClassifier():
     cv2.destroyAllWindows()
 
 def main():
-    MarvellousImageClassifier()
+    ImageClassifier()
 
 if __name__ == "__main__":
     main()
